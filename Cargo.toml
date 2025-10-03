@@ -1,0 +1,50 @@
+[package]
+name = "cryptoquest-rust"
+version = "1.0.0"
+edition = "2021"
+authors = ["Omkar Jadhav <omkarnjadhav6898.in@gmail.com>"]
+description = "High-performance, memory-safe system programming examples in Rust for CryptoQuest platform"
+license = "MIT"
+homepage = "https://github.com/your-username/cryptoquest"
+repository = "https://github.com/your-username/cryptoquest"
+keywords = ["cryptocurrency", "system-programming", "high-performance", "api-integration", "sql-database"]
+categories = ["web-programming", "api-bindings", "database", "concurrency"]
+readme = "README.md"
+
+[dependencies]
+
+[dev-dependencies]
+
+[[bin]]
+name = "advanced_system"
+path = "advanced_system_programming.rs"
+
+[[bin]]
+name = "system_basic"
+path = "system_programming.rs"
+
+[[bin]]
+name = "api_integration"
+path = "api_integration.rs"
+
+[[bin]]
+name = "api_demo"
+path = "api_demo.rs"
+
+[[bin]]
+name = "sql_database"
+path = "sql_database_system.rs"
+
+[[bin]]
+name = "sql_demo"
+path = "sql_demo_simple.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[profile.dev]
+opt-level = 0
+debug = true
